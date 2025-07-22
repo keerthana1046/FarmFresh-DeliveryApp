@@ -1,0 +1,140 @@
+.cart {
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.cart-container {
+  width: 100%;
+}
+
+.carttitle {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 80px 100px 60px 60px;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #333;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.cartitems {
+  font-weight: normal;
+}
+
+.cartitems img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cross {
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.cart-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.cart-total {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.cart-total h2 {
+  color: #2d6230;
+  margin-bottom: 20px;
+}
+
+.cart-details {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.cart-total button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #2d7b37;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-total button:hover {
+  background-color: #1e5f2a;
+}
+
+.cart-code {
+  flex: 1;
+  min-width: 300px;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.code-input {
+  display: flex;
+  margin-top: 10px;
+}
+
+.code-input input {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px 0 0 6px;
+  flex: 1;
+}
+
+.code-input button {
+  padding: 10px 20px;
+  background-color: #2d7b37;
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.toast {
+  margin-top: 10px;
+  color: #b30000;
+  font-weight: bold;
+  background: #fff0f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #b30000;
+}
+.delete-emoji {
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  color: black;
+  transition: transform 0.2s ease;
+}
+
+.delete-emoji:hover {
+  transform: scale(1.2);
+}
+
+

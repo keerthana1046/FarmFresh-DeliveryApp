@@ -1,0 +1,28 @@
+.footer{
+    color: white;
+    background-color: rgb(42, 59, 42);
+    display: flex;
+    flex-direction: column;
+    padding-top: 55px;
+    align-items: center;
+    gap: 20px;
+    font-size: 16px;
+    margin-top: 80px;
+}
+.footer-content{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+.icons{
+    width: 40px;
+    margin-right: 15px;
+    display: flex;
+    gap: 17px;
+}

@@ -1,0 +1,102 @@
+.placeorder {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.placeorder-left,
+.placeorder-right {
+  flex: 1;
+  min-width: 300px;
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+.placeorder-left h2,
+.placeorder-right h2 {
+  margin-bottom: 20px;
+  color: #2d6230;
+}
+
+.placeorder-left p,
+.placeorder-right p {
+  margin: 10px 0;
+  color: #444;
+}
+
+.edit-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.edit-box input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.edit-box input:focus {
+  border-color: #2d7b37;
+}
+
+.btn-edit,
+.btn-save {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2d7b37;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.btn-edit:hover,
+.btn-save:hover {
+  background-color: #24632c;
+}
+
+.payment-options {
+  margin-top: 20px;
+}
+
+.payment-options label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.btn-place {
+  margin-top: 25px;
+  padding: 12px 24px;
+  background-color: #2d7b37;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-place:hover {
+  background-color: #24632c;
+}
+
+@media (max-width: 768px) {
+  .placeorder {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+}

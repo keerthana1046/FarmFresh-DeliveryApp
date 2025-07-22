@@ -1,0 +1,151 @@
+.login-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 480px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: fadeIn 0.4s ease-in-out;
+  position: relative;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-title h2 {
+  font-size: 24px;
+  color: #2e2e2e;
+}
+
+.login-title img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.login-inputs {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.login-inputs input {
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.login-inputs input:focus {
+  border-color: #3d925c;
+}
+
+.login-container button {
+  padding: 12px;
+  background-color: #3d925c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #2e6e48;
+}
+
+.condition {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  gap: 10px;
+  color: #555;
+}
+
+.login-container span {
+  color: #d17a0c;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+@media (min-width: 550px) {
+  .login-inputs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .login-inputs input[name='email'],
+  .login-inputs input[name='password'],
+  .login-inputs input[name='confirmPassword'] {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 500px) {
+  .login-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .login-title h2 {
+    font-size: 20px;
+  }
+}
+.toast-message {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  z-index: 10;
+  animation: fadeInOut 2.5s ease-in-out;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+  10%, 90% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+}
+.google-login {
+  text-align: center;
+  margin-top: 10px;
+}
+
+

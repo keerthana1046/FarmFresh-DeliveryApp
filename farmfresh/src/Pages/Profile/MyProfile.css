@@ -1,0 +1,54 @@
+.profile-page {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 20px;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-page h2, .profile-page h3 {
+  text-align: center;
+  color: #2c4d30;
+  margin-bottom: 20px;
+}
+
+.profile-section, .address-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-section div, .address-section div {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-section label, .address-section label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.profile-section input, .address-section input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.address-section button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2d7b37;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.address-section button:hover {
+  background-color: #24632c;
+}
